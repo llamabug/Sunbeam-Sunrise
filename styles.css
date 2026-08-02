@@ -1,0 +1,91 @@
+
+.outfit {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.galindo {
+  font-family: "Galindo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+    text-align: center;
+    font-family: Outfit;
+    background-color: #f4d9d7;
+    color: #d04138;
+
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0;
+    margin-top: 60px;
+    font-family: Galindo;
+    text-decoration: underline wavy;
+    text-underline-offset: 6px;
+
+}
+
+h2 {
+    font-style: italic;
+    font-weight: 500;
+}
+
+img {
+    width: 600px;
+    border-radius: 20px;
+    border: 1.5px solid #d04138;
+}
+
+li {
+    text-align: left;
+}
+
+
+.container {
+    display: flex;
+}
+
+.rbox, .lbox {
+    width: 50vw;
+    text-align: center;
+}
+
+
+.popup {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.popup-content {
+    padding: 30px;
+    width: 250px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.popup-content button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.popup-content button:hover {
+    background: #ff9891;
+}
